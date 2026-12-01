@@ -1,4 +1,4 @@
-# ðADVANCED 03: Broken Authentication via Targeted SQL Injection
+# ADVANCED 03: Broken Authentication via Targeted SQL Injection
 
 ## Goal
 Bypass the login form to gain unauthorized administrator access, proving a **Broken Authentication** vulnerability.
