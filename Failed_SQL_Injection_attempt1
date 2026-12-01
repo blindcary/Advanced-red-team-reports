@@ -1,9 +1,9 @@
-# âBLOCKED EXPLOIT: SQL Injection Attempt (Tool/Network Obstruction)
+# BLOCKED EXPLOIT: SQL Injection Attempt (Tool/Network Obstruction)
 
-## ðGoal
+## Goal
 Bypass the application login using a classic SQL Injection payload (`' OR 1=1 --`) targeting the email parameter, aiming for a Broken Authentication (A07) finding.
 
-## ðMethodology and Obstacles
+## Methodology and Obstacles
 The intended methodology involved intercepting the login API request using **Burp Suite** and modifying the JSON payload in the Repeater tab.
 
 ### Key Obstacles Encountered
@@ -13,7 +13,7 @@ The intended methodology involved intercepting the login API request using **Bur
 
 ---
 
-## ðConclusion and Pivot
+## Conclusion and Pivot
 
 ### Finding
 The SQL Injection attack was inconclusive due to technical and environmental failures, not application-level defense. The application's defenses against the payload could not be fully tested.
